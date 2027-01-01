@@ -1,6 +1,6 @@
 # Haunting Ground - Jefri HD
 
-HD textures for **Haunting Ground** (PS2) on the PCSX2 emulator: 4,441 texture files covering rooms, characters, items, maps, letters, menus and subtitles.
+HD textures for **Haunting Ground** (PS2) on the PCSX2 emulator: 4,540 texture files covering rooms, characters, items, maps, letters, menus and subtitles, plus a 60 fps patch.
 
 **[Download it from the Releases page](../../releases/latest)**
 
@@ -8,7 +8,7 @@ HD textures for **Haunting Ground** (PS2) on the PCSX2 emulator: 4,441 texture f
 |---|---|
 | Game version | American only: **SLUS-21075**, CRC **901AAC09** |
 | Emulator | Made and tested with PCSX2 2.8.2 |
-| Disk space | About 14 GB after unpacking, 6.2 GB to download |
+| Disk space | About 14 GB after unpacking, 6.5 GB to download |
 | Memory | See [Precache](#2-settings-needed) below |
 
 You need your own copy of the game. No game, BIOS or saves are included. The European version and Demento (Japan) are not supported.
@@ -22,9 +22,11 @@ You need your own copy of the game. No game, BIOS or saves are included. The Eur
 ![Item menu, original and Jefri HD](pictures/menu.jpg)
 ![Fountain garden, original and Jefri HD](pictures/fountain-garden.jpg)
 
-Pictures from the running game during testing, at 8x resolution. The optional lighting patch is on in **both** halves, so the difference you see comes from the textures.
+Pictures from the running game during testing of version 1.0, at 8x resolution. An extra lighting patch, which is not part of this download, is on in **both** halves, so the difference you see comes from the textures.
 
 ## Install
+
+Coming from version 1.0? Delete `Documents\PCSX2\textures\SLUS-21075` first, and untick and delete the old lighting patch. It clashes with the new Jefri HD patch.
 
 ### 1. Textures (needed)
 
@@ -53,20 +55,25 @@ Right-click the game in PCSX2, choose **Properties**, then **Graphics**:
 - **Off** starts much lower on memory and grows with the rooms you visit. This is the safer choice for most PCs.
 - **On** loads everything at the start and takes about 17 GB of memory. Only for PCs with 32 GB or more.
 
-The small zip "Settings-and-optional-lighting-patch" has a ready-made settings file for `Documents\PCSX2\gamesettings`. Use it only if you have no settings of your own for this game yet, because it would replace them.
+### 3. Jefri HD patch (needed for the HD items)
 
-### 3. Lighting patch (optional)
+It gives 60 fps, steady clothes and hair at 60 fps, and the HD item pictures. **It has to be switched on.** Without it, many item pictures stay in PS2 quality.
 
-Deeper shadows, clearer light and thinner haze. The textures work without it. It ran in test photos of a number of rooms, **not in a full playthrough**, so keep a normal memory card save.
+1. Download `Jefri-HD-patch-and-settings-1.1.zip` and copy the `.pnach` file from its `cheats` folder into `Documents\PCSX2\cheats`.
+2. In the game's **Properties**, open **Cheats**, turn on *Enable Cheats* and tick **Jefri HD patch**. Don't tick another 60 fps patch beside it.
+3. Start the game fresh and load a memory card save.
 
-1. Copy the `.pnach` file from the small zip into `Documents\PCSX2\cheats`.
-2. In the game's **Properties**, open **Cheats**, turn on *Enable Cheats* and tick all five options.
+To remove it, untick it and restart the game. RetroAchievements hardcore mode blocks cheats.
 
-To remove it, untick them and restart the game. RetroAchievements hardcore mode blocks cheats.
+The same zip has a ready-made settings file for `Documents\PCSX2\gamesettings` that switches on everything from steps 2 and 3. Use it only if you have no settings of your own for this game yet, because it would replace them.
 
 ## Remove
 
-Delete `textures\SLUS-21075` and turn the settings back.
+Delete `textures\SLUS-21075`, untick the patch and turn the settings back.
+
+## Credits
+
+The 60 fps part of the patch is [Haunting Ground - 60 FPS Patch](https://github.com/MetehanDemirel/Haunting-Ground-PS2) v1.1 by MetehanDemirel, used under the MIT licence. The full licence text is inside the patch file.
 
 ## About
 
