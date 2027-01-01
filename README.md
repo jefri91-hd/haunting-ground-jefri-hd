@@ -1,6 +1,6 @@
 # Haunting Ground - Jefri HD
 
-HD textures for **Haunting Ground** (PS2) on the PCSX2 emulator: 4,540 texture files covering rooms, characters, items, maps, letters, menus and subtitles, plus a 60 fps patch.
+HD textures for **Haunting Ground** (PS2) on the PCSX2 emulator: 4,542 texture files covering rooms, characters, items, maps, letters, menus and subtitles, plus a 60 fps patch.
 
 **[Download it from the Releases page](../../releases/latest)**
 
@@ -8,19 +8,24 @@ HD textures for **Haunting Ground** (PS2) on the PCSX2 emulator: 4,540 texture f
 |---|---|
 | Game version | American only: **SLUS-21075**, CRC **901AAC09** |
 | Emulator | Made and tested with PCSX2 2.8.2 |
-| Disk space | About 14 GB after unpacking, 6.5 GB to download |
+| Disk space | About 15 GB after unpacking, 6.8 GB to download |
 | Memory | See [Precache](#2-settings-needed) below |
 
 You need your own copy of the game. No game, BIOS or saves are included. The European version and Demento (Japan) are not supported.
 
 ## Before and after
 
-![Ruined garden, original and Jefri HD](pictures/ruined-garden.jpg)
 ![Terrace, original and Jefri HD](pictures/terrace.jpg)
+![Pillar hall, original and Jefri HD](pictures/pillar-hall.jpg)
+![Garden with the well, original and Jefri HD](pictures/well-garden.jpg)
+![Chapel gate, original and Jefri HD](pictures/chapel-gate.jpg)
 ![Stair hall, original and Jefri HD](pictures/stair-hall.jpg)
 ![Hewie, original and Jefri HD](pictures/hewie.jpg)
 ![Item menu, original and Jefri HD](pictures/menu.jpg)
-![Fountain garden, original and Jefri HD](pictures/fountain-garden.jpg)
+
+The new main menu:
+
+![Main menu with Jefri HD](pictures/main-menu.jpg)
 
 Pictures from the running game during testing, at 8x resolution. An extra lighting patch, which is not part of this download, is on in **both** halves, so the difference you see comes from the textures.
 
@@ -39,7 +44,7 @@ Documents\PCSX2\textures\SLUS-21075\replacements\rooms\...
 Documents\PCSX2\textures\SLUS-21075\replacements\Hewie\...
 ```
 
-If there is an extra folder with the name of the zip in between, move `SLUS-21075` out of it. If you already have other textures for this game, move them away first.
+If there is an extra folder with the name of the zip in between, move `SLUS-21075` out of it. If you already have other textures for this game, move them away first. Updating from an earlier download of this pack? Delete the `SLUS-21075` folder first, then unpack the new files.
 
 ### 2. Settings (needed)
 
@@ -51,7 +56,7 @@ Right-click the game in PCSX2, choose **Properties**, then **Graphics**:
 *Precache Textures* is optional:
 
 - **Off** starts much lower on memory and grows with the rooms you visit. This is the safer choice for most PCs.
-- **On** loads everything at the start and takes about 17 GB of memory. Only for PCs with 32 GB or more.
+- **On** loads everything at the start and takes about 18 GB of memory. Only for PCs with 32 GB or more.
 
 ### 3. Jefri HD patch (needed for the HD items)
 
