@@ -22,15 +22,13 @@ You need your own copy of the game. No game, BIOS or saves are included. The Eur
 ![Item menu, original and Jefri HD](pictures/menu.jpg)
 ![Fountain garden, original and Jefri HD](pictures/fountain-garden.jpg)
 
-Pictures from the running game during testing of version 1.0, at 8x resolution. An extra lighting patch, which is not part of this download, is on in **both** halves, so the difference you see comes from the textures.
+Pictures from the running game during testing, at 8x resolution. An extra lighting patch, which is not part of this download, is on in **both** halves, so the difference you see comes from the textures.
 
 ## Install
 
-Coming from version 1.0? Delete `Documents\PCSX2\textures\SLUS-21075` first, and untick and delete the old lighting patch. It clashes with the new Jefri HD patch.
-
 ### 1. Textures (needed)
 
-1. Download all four zips from the [Releases page](../../releases/latest). Each one is a normal zip that opens on its own.
+1. Download `Jefri-HD-Part-1.zip` to `Jefri-HD-Part-4.zip` from the [Releases page](../../releases/latest). Each one is a normal zip that opens on its own.
 2. Close PCSX2.
 3. Unpack all four into the `textures` folder of PCSX2. In a normal installation that is `Documents\PCSX2\textures`. They share the same folders, so say yes if Windows asks to merge.
 
@@ -59,8 +57,8 @@ Right-click the game in PCSX2, choose **Properties**, then **Graphics**:
 
 It gives 60 fps, steady clothes and hair at 60 fps, and the HD item pictures. **It has to be switched on.** Without it, many item pictures stay in PS2 quality.
 
-1. Download `Jefri-HD-patch-and-settings-1.1.zip` and copy the `.pnach` file from its `cheats` folder into `Documents\PCSX2\cheats`.
-2. In the game's **Properties**, open **Cheats**, turn on *Enable Cheats* and tick **Jefri HD patch**. Don't tick another 60 fps patch beside it.
+1. Download `Jefri-HD-Patch.zip` and copy the `.pnach` file from its `cheats` folder into `Documents\PCSX2\cheats`.
+2. In the game's **Properties**, open **Cheats**, turn on *Enable Cheats* and tick **Jefri HD patch**. Don't tick another 60 fps or lighting patch beside it.
 3. Start the game fresh and load a memory card save.
 
 To remove it, untick it and restart the game. RetroAchievements hardcore mode blocks cheats.
